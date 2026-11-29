@@ -15,3 +15,15 @@ console.log(devide)
 
 var modulus = 52 % 10 ;
 console.log(modulus)
+
+
+
+
+
+
+
+
+
+
+
+
